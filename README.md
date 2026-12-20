@@ -6,14 +6,14 @@ Checks that the Krypteia contracts on Robinhood Chain are the code of the publis
 A contract address alone proves nothing: anyone can deploy a contract that looks like the pool. This check reads the code at the
 address and compares it with a pinned build.
 
-## How the check works
+What it checks, for each Krypteia contract:
 
-| Step | What happens |
-| :--- | :--- |
-| 1 | Read the runtime bytecode at the address from the RPC of Robinhood Chain mainnet (4663) |
-| 2 | Zero the parts that differ between a build and a deployment: the immutable slots, the library link slots and the metadata trailer |
-| 3 | Compare the length and the SHA-256 of the result with the pinned build in `src/builds.json` |
-| 4 | Read the immutable and link slots and compare them with the expected addresses: the pool's verifier, the adapter's `PoolManager`, the registry's ERC-6538 registry and ERC-5564 announcer, the three Poseidon libraries |
+1. **Code.** The runtime bytecode at the address is read from the RPC of Robinhood Chain mainnet (4663).
+2. **Mask.** The parts that differ between a build and a deployment are zeroed: the immutable slots, the library link slots and the
+   metadata trailer.
+3. **Build.** The length and the SHA-256 of the result are compared with the pinned build in `src/builds.json`.
+4. **Slots.** The immutable and link slots are read and compared with the expected addresses: the pool's verifier, the adapter's
+   `PoolManager`, the registry's ERC-6538 registry and ERC-5564 announcer, and the three Poseidon libraries.
 
 `src/builds.json` is generated from a build of the contracts repository with `scripts/build-pins.mjs`. The same comparison
 against a fresh build is `npm run reproduce` in the contracts repository.
@@ -66,12 +66,10 @@ npm test
 
 ## Related
 
-| Repository | What it holds |
-| :--- | :--- |
-| [contracts](https://github.com/krypteia-apps/contracts) | The contract source, tests and a script that compares the deployed bytecode with a build |
-| [interfaces](https://github.com/krypteia-apps/interfaces) | The ABIs and the contract addresses |
-| [circuits](https://github.com/krypteia-apps/circuits) | The circuit and the trusted setup behind the verifier |
+- [contracts](https://github.com/krypteia-apps/contracts): the source these checks compare against
+- [interfaces](https://github.com/krypteia-apps/interfaces): ABIs and addresses
+- [circuits](https://github.com/krypteia-apps/circuits): the circuit and the trusted setup behind the verifier
 
 ## License
 
-[MIT](LICENSE)
+MIT

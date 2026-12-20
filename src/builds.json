@@ -1,0 +1,251 @@
+[
+  {
+    "name": "ShieldedPool",
+    "address": "0x0D8309714E714CdEe4219aeDe1293F5108Ae406A",
+    "runtimeLength": 13663,
+    "masks": [
+      [
+        717,
+        32
+      ],
+      [
+        8023,
+        32
+      ],
+      [
+        5479,
+        20
+      ],
+      [
+        5247,
+        20
+      ],
+      [
+        10125,
+        20
+      ],
+      [
+        10295,
+        20
+      ],
+      [
+        7556,
+        20
+      ],
+      [
+        13610,
+        53
+      ]
+    ],
+    "maskedSha256": "7397183881ce7a046c859bd33f9c0ebf99c57d72477dac8c557ee44aa7ecf894",
+    "immutables": [
+      {
+        "start": 717,
+        "length": 32,
+        "value": "0x0d08fe76e404c8b2f505d75b0cfab2eb1964067f"
+      },
+      {
+        "start": 8023,
+        "length": 32,
+        "value": "0x0d08fe76e404c8b2f505d75b0cfab2eb1964067f"
+      }
+    ],
+    "links": [
+      {
+        "start": 5479,
+        "length": 20,
+        "value": "0x369b1730a8fa00b0b09a1fd84721fce530ca8ece"
+      },
+      {
+        "start": 5247,
+        "length": 20,
+        "value": "0x6ea4e0cad1d37b4dc04f0c4dd57087a82dd664ce"
+      },
+      {
+        "start": 10125,
+        "length": 20,
+        "value": "0x6ea4e0cad1d37b4dc04f0c4dd57087a82dd664ce"
+      },
+      {
+        "start": 10295,
+        "length": 20,
+        "value": "0x6ea4e0cad1d37b4dc04f0c4dd57087a82dd664ce"
+      },
+      {
+        "start": 7556,
+        "length": 20,
+        "value": "0x5ccc54b25034ca0105e0dbce33564121cff55455"
+      }
+    ]
+  },
+  {
+    "name": "UniswapAdapter",
+    "address": "0x35A4D9B00BE28152B9EF43EAd962DfDCD222d6C9",
+    "runtimeLength": 5846,
+    "masks": [
+      [
+        383,
+        32
+      ],
+      [
+        1251,
+        32
+      ],
+      [
+        2049,
+        32
+      ],
+      [
+        2435,
+        32
+      ],
+      [
+        2593,
+        32
+      ],
+      [
+        2707,
+        32
+      ],
+      [
+        2746,
+        32
+      ],
+      [
+        2919,
+        32
+      ],
+      [
+        3955,
+        32
+      ],
+      [
+        5793,
+        53
+      ]
+    ],
+    "maskedSha256": "366070de42e9529a1f9fe046d5ffdee193bd9e31395772657986ece6dca5a204",
+    "immutables": [
+      {
+        "start": 383,
+        "length": 32,
+        "value": "0x8366a39cc670b4001a1121b8f6a443a643e40951"
+      },
+      {
+        "start": 1251,
+        "length": 32,
+        "value": "0x8366a39cc670b4001a1121b8f6a443a643e40951"
+      },
+      {
+        "start": 2049,
+        "length": 32,
+        "value": "0x8366a39cc670b4001a1121b8f6a443a643e40951"
+      },
+      {
+        "start": 2435,
+        "length": 32,
+        "value": "0x8366a39cc670b4001a1121b8f6a443a643e40951"
+      },
+      {
+        "start": 2593,
+        "length": 32,
+        "value": "0x8366a39cc670b4001a1121b8f6a443a643e40951"
+      },
+      {
+        "start": 2707,
+        "length": 32,
+        "value": "0x8366a39cc670b4001a1121b8f6a443a643e40951"
+      },
+      {
+        "start": 2746,
+        "length": 32,
+        "value": "0x8366a39cc670b4001a1121b8f6a443a643e40951"
+      },
+      {
+        "start": 2919,
+        "length": 32,
+        "value": "0x8366a39cc670b4001a1121b8f6a443a643e40951"
+      },
+      {
+        "start": 3955,
+        "length": 32,
+        "value": "0x8366a39cc670b4001a1121b8f6a443a643e40951"
+      }
+    ],
+    "links": []
+  },
+  {
+    "name": "StealthRegistry",
+    "address": "0x152D29bFE68832C12004E722Ad155198CB69E0c1",
+    "runtimeLength": 3399,
+    "masks": [
+      [
+        160,
+        32
+      ],
+      [
+        988,
+        32
+      ],
+      [
+        1522,
+        32
+      ],
+      [
+        240,
+        32
+      ],
+      [
+        784,
+        32
+      ],
+      [
+        3346,
+        53
+      ]
+    ],
+    "maskedSha256": "9e8e9095c91b94cd234902da890a57acf45971641a5889c95adcb06a9fb694c3",
+    "immutables": [
+      {
+        "start": 160,
+        "length": 32,
+        "value": "0x6538e6bf4b0ebd30a8ea093027ac2422ce5d6538"
+      },
+      {
+        "start": 988,
+        "length": 32,
+        "value": "0x6538e6bf4b0ebd30a8ea093027ac2422ce5d6538"
+      },
+      {
+        "start": 1522,
+        "length": 32,
+        "value": "0x6538e6bf4b0ebd30a8ea093027ac2422ce5d6538"
+      },
+      {
+        "start": 240,
+        "length": 32,
+        "value": "0x55649e01b5df198d18d95b5cc5051630cfd45564"
+      },
+      {
+        "start": 784,
+        "length": 32,
+        "value": "0x55649e01b5df198d18d95b5cc5051630cfd45564"
+      }
+    ],
+    "links": []
+  },
+  {
+    "name": "Groth16Verifier",
+    "address": "0x0d08FE76e404C8b2F505d75b0cFAB2eb1964067F",
+    "runtimeLength": 1904,
+    "masks": [
+      [
+        1851,
+        53
+      ]
+    ],
+    "maskedSha256": "ddb3eadc8789588312ec86be2c95fb4fe538559846373dace809c38336962dd9",
+    "immutables": [],
+    "links": []
+  }
+]

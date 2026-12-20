@@ -1,0 +1,25 @@
+{
+  "name": "krypteia-verify",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Checks that the code at a Krypteia contract address on Robinhood Chain is the published source",
+  "license": "MIT",
+  "type": "module",
+  "bin": { "krypteia-verify": "src/cli.ts" },
+  "scripts": {
+    "verify": "tsx src/cli.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test test/*.test.ts"
+  },
+  "dependencies": {
+    "viem": "^2.58.10"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
